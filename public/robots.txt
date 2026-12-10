@@ -1,5 +1,4 @@
-# TODO(deploy): Replace REPLACE_WITH_NEW_VERCEL_URL with the new v2 Vercel production URL
 User-agent: *
 Allow: /
 
-Sitemap: https://REPLACE_WITH_NEW_VERCEL_URL.vercel.app/sitemap.xml
+Sitemap: https://kavin-portfolio-pc.vercel.app/sitemap.xml

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TODO(deploy): Replace REPLACE_WITH_NEW_VERCEL_URL with the new v2 Vercel production URL -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://REPLACE_WITH_NEW_VERCEL_URL.vercel.app/</loc>
+    <loc>https://kavin-portfolio-pc.vercel.app/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
