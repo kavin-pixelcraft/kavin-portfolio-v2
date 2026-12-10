@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #07080a;
+  --color-charcoal: #0d0f14;
+  --color-elevated: #131720;
+  --color-silver-bright: #edf0f5;
+  --color-silver-mid: #a6b0bf;
+  --color-silver-muted: #7f8a9a;
+  --color-electric: #3b82f6;
+  --color-electric-bright: #60a5fa;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--ink-silver-bright);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-obsidian);
+    color: var(--ink-silver-bright);
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--ink-silver-bright);
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  p {
+    max-width: 68ch;
+  }
+
+  ::selection {
+    background-color: rgba(59, 130, 246, 0.28);
+    color: var(--ink-silver-bright);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-blue-bright);
+    outline-offset: 3px;
+  }
+
+  a {
+    text-underline-offset: 4px;
+  }
+
+  /* Custom precision scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-obsidian);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f2530;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2f3848;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+.hairline-top {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.hairline-bottom {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.surface-panel {
+  background-color: var(--bg-charcoal);
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal],
+  [data-rule-draw] {
+    animation: none !important;
+    transition-property: color, background-color, border-color !important;
+  }
+}

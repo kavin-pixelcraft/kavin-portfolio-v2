@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T18:48:00+05:30",
+  "title": "Design System: KAVIN — Digital Experience 2.0",
+  "extensions": {
+    "colorMeta": {
+      "obsidian-ground": {
+        "role": "neutral",
+        "displayName": "Obsidian Ground",
+        "canonical": "#07080a",
+        "tonalRamp": ["#050608", "#07080a", "#0d0f14", "#131720", "#191f2b", "#2d3544", "#4b5565", "#7f8a9a"]
+      },
+      "charcoal-surface": {
+        "role": "neutral",
+        "displayName": "Charcoal Surface",
+        "canonical": "#0d0f14",
+        "tonalRamp": ["#07080a", "#0d0f14", "#131720", "#1c2230", "#293142", "#404b61", "#6b778d", "#a6b0bf"]
+      },
+      "elevated-panel": {
+        "role": "neutral",
+        "displayName": "Elevated Panel",
+        "canonical": "#131720",
+        "tonalRamp": ["#0a0c11", "#131720", "#191f2b", "#242c3c", "#354055", "#515f7a", "#7e8ca6", "#c4ccd9"]
+      },
+      "silver-bright": {
+        "role": "neutral",
+        "displayName": "Metallic Silver Bright",
+        "canonical": "#edf0f5",
+        "tonalRamp": ["#1f242d", "#3d4654", "#616d80", "#8995a8", "#b2bccb", "#cfd6e2", "#e2e6ef", "#edf0f5"]
+      },
+      "silver-mid": {
+        "role": "neutral",
+        "displayName": "Metallic Silver Mid",
+        "canonical": "#a6b0bf",
+        "tonalRamp": ["#191e26", "#2f3845", "#4a5668", "#697689", "#8996a8", "#a6b0bf", "#c5ccd6", "#e4e8ee"]
+      },
+      "electric-blue": {
+        "role": "primary",
+        "displayName": "Electric Blue",
+        "canonical": "#3b82f6",
+        "tonalRamp": ["#0b1a36", "#132d5e", "#1d4591", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#dbeafe"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero <h1> statement only." },
+      "headline": { "displayName": "Headline", "purpose": "Section <h2> headings paired with lateral indices." },
+      "title": { "displayName": "Title", "purpose": "Project headings, service tracks, and drawer headers." },
+      "body": { "displayName": "Body", "purpose": "Narrative prose and case-study explanations (max 68ch)." },
+      "label": { "displayName": "Label", "purpose": "Monospace stack tags, tabular indices, and <dt> metadata." }
+    },
+    "shadows": [
+      {
+        "name": "hairline-flat",
+        "value": "none",
+        "purpose": "Cards and panels rely on 1px titanium borders (rgba(216,222,233,0.1)) and matte tonal stepping instead of shadows."
+      },
+      {
+        "name": "drawer-overlay",
+        "value": "0 25px 50px -12px rgba(0, 0, 0, 0.65)",
+        "purpose": "Separates the slide-over CaseStudyDrawer above the darkened backdrop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expo-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Section scroll reveals (GSAP expo.out), drawer slide transitions, and hero tagline swap."
+      },
+      {
+        "name": "canvas-crossfade",
+        "value": "opacity 500ms ease-out",
+        "purpose": "Smoothly fades in the lazy-loaded 3D Gyro-Monolith over HeroStaticFallback after first WebGL frame paint."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action button with slate-obsidian fill and restrained electric-blue border edge.",
+      "html": "<button class=\"ds-btn-primary\">View My Work<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: 4px; background: #0f172a; color: var(--ink-silver-bright, #edf0f5); border: 1px solid rgba(59, 130, 246, 0.42); font-family: \"Manrope\", sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 0.2s, border-color 0.2s; } .ds-btn-primary:hover { background: #131f38; border-color: #60a5fa; } .ds-btn-primary:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary matte-charcoal action button with crisp titanium border.",
+      "html": "<button class=\"ds-btn-secondary\">Copy Email</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: 4px; background: var(--bg-charcoal, #0d0f14); color: var(--ink-silver-bright, #edf0f5); border: 1px solid rgba(216, 222, 233, 0.22); font-family: \"Manrope\", sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 0.2s, border-color 0.2s; } .ds-btn-secondary:hover { background: var(--bg-elevated, #131720); border-color: var(--ink-silver-mid, #a6b0bf); } .ds-btn-secondary:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }"
+    },
+    {
+      "name": "Stack Tag",
+      "kind": "chip",
+      "refersTo": "tag-neutral",
+      "description": "Compact monospace badge for verified stack technologies and engineering labels.",
+      "html": "<span class=\"ds-tag\">TypeScript</span>",
+      "css": ".ds-tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 3px; background: var(--bg-elevated, #131720); border: 1px solid rgba(216, 222, 233, 0.1); color: var(--ink-silver-mid, #a6b0bf); font-family: \"JetBrains Mono\", monospace; font-size: 12px; line-height: 1; letter-spacing: 0.02em; }"
+    },
+    {
+      "name": "Surface Panel",
+      "kind": "card",
+      "refersTo": "surface-panel",
+      "description": "Flat matte-charcoal architectural container separated by 1px titanium hairlines.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-panel-meta\"><span>01 · 2026</span></div><h3 class=\"ds-panel-title\">DairyFlow — Dairy Collection Management System</h3><p class=\"ds-panel-copy\">Structured full-stack platform with fixed-point arithmetic and MongoDB Atlas transactions.</p></div>",
+      "css": ".ds-panel { background: var(--bg-charcoal, #0d0f14); border: 1px solid rgba(216, 222, 233, 0.1); border-radius: 6px; padding: 24px; color: var(--ink-silver-bright, #edf0f5); font-family: \"Manrope\", sans-serif; } .ds-panel-meta { font-family: \"JetBrains Mono\", monospace; font-size: 12px; color: #60a5fa; margin-bottom: 10px; } .ds-panel-title { font-family: \"Archivo\", sans-serif; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 8px; } .ds-panel-copy { font-size: 14px; line-height: 1.6; color: var(--ink-silver-mid, #a6b0bf); margin: 0; }"
+    },
+    {
+      "name": "Precision Navbar",
+      "kind": "nav",
+      "refersTo": "surface-panel",
+      "description": "Sticky obsidian header with monogram, numbered section links, and 1px scroll-progress hairline.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-nav-inner\"><a href=\"#home\" class=\"ds-brand\"><span class=\"ds-monogram\">K</span><span>KAVIN</span></a><nav class=\"ds-links\"><a href=\"#work\" class=\"ds-link ds-link-active\"><span class=\"ds-idx\">01</span>Work</a><a href=\"#about\" class=\"ds-link\"><span class=\"ds-idx\">02</span>About</a></nav></div></header>",
+      "css": ".ds-nav { background: rgba(7, 8, 10, 0.9); border-bottom: 1px solid rgba(216, 222, 233, 0.1); padding: 0 20px; font-family: \"Manrope\", sans-serif; } .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; } .ds-brand { display: inline-flex; align-items: center; gap: 10px; color: #edf0f5; text-decoration: none; font-family: \"Archivo\", sans-serif; font-weight: 600; } .ds-monogram { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 4px; border: 1px solid rgba(216, 222, 233, 0.22); background: #0d0f14; font-size: 14px; font-weight: 700; } .ds-links { display: flex; gap: 6px; } .ds-link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 4px; font-size: 14px; color: #a6b0bf; text-decoration: none; transition: color 0.15s, background-color 0.15s; } .ds-link:hover, .ds-link-active { color: #edf0f5; background: #0d0f14; } .ds-link:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; } .ds-idx { font-family: \"JetBrains Mono\", monospace; font-size: 12px; color: #60a5fa; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Machined Precision Instrument",
+    "overview": "KAVIN — Digital Experience 2.0 is built around dark obsidian and matte charcoal planes divided by crisp titanium hairlines, paired with metallic silver typography and restrained electric-blue telemetry accents. Rather than relying on glowing neon borders, gradient-clipped display headlines, or uniform icon-card grids, visual authority comes from strict surface stepping, tabular technical specifications, and a selective interactive 3D Gyro-Monolith centerpiece.",
+    "keyCharacteristics": [
+      "Deep obsidian ground with matte charcoal surface elevation and 1px titanium structural hairlines.",
+      "Metallic silver value hierarchy engineered for WCAG AA+ readability on dark grounds.",
+      "Electric-blue accent reserved strictly for active indicators, focus states, 3D edge highlights, and primary action edges.",
+      "Self-hosted variable WOFF2 typography pairing Archivo display headings with Manrope body copy and JetBrains Mono tabular specs."
+    ],
+    "rules": [
+      {
+        "name": "The Restrained Signal Rule",
+        "body": "Electric-blue never floods background regions or decorative blurs; it marks only live state, focus, and primary action intent across less than 5% of the viewport.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Gradient-Text Rule",
+        "body": "Headings achieve emphasis through weight (600–700), scale (clamp), and bright silver contrast rather than gradient fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Side-Index Rule",
+        "body": "Section numbers (/01–/06) sit beside headings in a lateral grid rail or inline with list items—never stacked above headings as small uppercase eyebrows.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-Titanium Rule",
+        "body": "Panels and cards remain flat at rest with zero neon glow halos; elevation shifts happen via border contrast and subtle surface stepping.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use CSS custom properties from tokens.css for every obsidian surface, silver ink step, and electric-blue state.",
+      "Do keep body paragraphs under 68ch and maintain >= 4.5:1 contrast for all body text on #07080a and #0d0f14.",
+      "Do render HeroStaticFallback immediately on cold load and skip loading WebGL chunks when prefers-reduced-motion is enabled."
+    ],
+    "donts": [
+      "Don't place small uppercase eyebrow kickers above section or hero headings.",
+      "Don't apply gradient text fills, glowing box-shadow halos, or one-sided left accent bars on rounded containers.",
+      "Don't clip profile.jpg with circular or polygonal CSS masks, or place position: fixed drawers inside backdrop-filter ancestors."
+    ]
+  }
+}
